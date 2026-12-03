@@ -10,20 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=42513325">
-<!-- Shared confirmation page for every form on the site. Forms redirect here after a successful submission. -->
-<style>
-.ty{padding:112px 0 120px}
-.ty-card{max-width:720px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px}
-.ty-check{width:72px;height:72px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center}
-.ty-check svg{width:34px;height:34px;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-.ty-card h2{font-weight:900;font-size:36px;line-height:1.1;text-transform:uppercase;letter-spacing:-.01em}
-.ty-card h2 em{font-style:normal;color:var(--gold)}
-.ty-card p{font-size:16px;line-height:1.7;color:rgba(255,255,255,.65)}
-.ty-note{margin-top:8px;width:100%;padding:18px 24px;background:rgba(153,0,0,.18);border-left:3px solid var(--red-bright);text-align:left;font-size:14px;line-height:1.6;color:#fff}
-.ty-note a{color:var(--gold);font-weight:700}
-.ty-card .btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;padding-top:12px}
-@media (max-width:560px){ .ty{padding:72px 0 80px} .ty-card h2{font-size:28px} }
-</style>
+<!-- Shared confirmation page for every form on the site (Kitchen Sink blocks: A3a, B1). Forms redirect here after a successful submission. -->
 </head>
 <body data-section="" data-root="../">
 
@@ -35,18 +22,17 @@
   <div class="inner"><h1>Thank You</h1></div>
 </section>
 
-<section class="ty">
+<!-- B1 RICH TEXT -->
+<section class="ks-rich">
   <div class="wrap">
-    <div class="ty-card">
-      <div class="ty-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-      <h2>Your Information <em>Has Been Received</em></h2>
-      <div class="rule"></div>
-      <p>Thank you for contacting the Gila River Police Department. A member of our team will review your submission and follow up with you if needed.</p>
-      <div class="ty-note">If this is an emergency, call <a href="tel:911">911</a>. For non-emergency police assistance, call <a href="tel:5205624511">(520) 562-4511</a>.</div>
-      <div class="btns">
-        <a href="../" class="btn">Back to Home <span class="arr">→</span></a>
-        <a href="../contact/" class="btn btn-ghost">Contact Us <span class="arr">→</span></a>
+    <div class="body">
+      <div class="ks-head">
+        <h2>Your Information <em>Has Been Received</em></h2>
+        <div class="rule"></div>
       </div>
+      <p>Thank you for contacting the Gila River Police Department. A member of our team will review your submission and follow up with you if needed.</p>
+      <div class="notice"><i>!</i><span>If this is an emergency, call 911. For non-emergency police assistance, call (520) 562-4511.</span></div>
+      <div class="btns"><a href="../" class="btn">Back to Home <span class="arr">→</span></a></div>
     </div>
   </div>
 </section>
