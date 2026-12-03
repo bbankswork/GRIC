@@ -92,7 +92,7 @@
 (() => { const f = document.getElementById('eventForm'), m = document.getElementById('eventFormMsg');
 f.addEventListener('submit', e => { e.preventDefault(); m.className = 'form-msg show';
   if (!f.checkValidity()) { m.classList.add('err'); m.textContent = 'Please complete all required fields.'; return; }
-  m.textContent = 'Thank you. Your request has been received. Please wait for formal confirmation from GRPD before advertising our attendance.'; f.reset(); }); })();
+  location.href = (window.GRIC_ROOT || '') + 'thank-you/'; }); })();
 </script>
 </body>
 </html>

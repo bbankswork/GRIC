@@ -159,12 +159,12 @@
 (() => { const f = document.getElementById('complaintForm'), m = document.getElementById('complaintFormMsg');
 f.addEventListener('submit', e => { e.preventDefault(); m.className = 'form-msg show';
   if (!f.checkValidity()) { m.classList.add('err'); m.textContent = 'Please complete all required fields.'; return; }
-  m.textContent = 'Thank you. Your complaint has been submitted to the GRPD Professional Standards Unit.'; f.reset(); }); })();
+  location.href = (window.GRIC_ROOT || '') + 'thank-you/'; }); })();
 /* ---- Prototype form: validates only, nothing is sent ---- */
 (() => { const f = document.getElementById('commendForm'), m = document.getElementById('commendFormMsg');
 f.addEventListener('submit', e => { e.preventDefault(); m.className = 'form-msg show';
   if (!f.checkValidity()) { m.classList.add('err'); m.textContent = 'Please complete all required fields.'; return; }
-  m.textContent = 'Thank you for recognizing a GRPD employee. Your commendation has been submitted.'; f.reset(); }); })();
+  location.href = (window.GRIC_ROOT || '') + 'thank-you/'; }); })();
 </script>
 </body>
 </html>

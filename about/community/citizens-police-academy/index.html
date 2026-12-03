@@ -157,8 +157,7 @@ cpa.addEventListener('submit', e => {
   e.preventDefault();
   cpaMsg.className = 'form-msg show';
   if (!cpa.checkValidity()) { cpaMsg.classList.add('err'); cpaMsg.textContent = 'Please complete all required fields, answer every question, and check both acknowledgments.'; return; }
-  cpaMsg.textContent = 'Application submitted. Thank you — GRPD will contact you about the next Citizens Police Academy class.';
-  cpa.reset();
+  location.href = (window.GRIC_ROOT || '') + 'thank-you/';
 });
 </script>
 </body>

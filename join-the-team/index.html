@@ -675,8 +675,7 @@ form.addEventListener('submit', e => {
     msg.textContent = 'Enter your full name, a valid email address, and a message to send this form.';
     return;
   }
-  msg.textContent = `Message sent. Thanks, ${name.split(' ')[0]} — a GRPD recruiter will reply to ${email}.`;
-  form.reset();
+  location.href = (window.GRIC_ROOT || '') + 'thank-you/';
 });
 </script>
 </body>

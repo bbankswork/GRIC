@@ -142,7 +142,7 @@
 (() => { const f = document.getElementById('recordsForm'), m = document.getElementById('recordsFormMsg');
 f.addEventListener('submit', e => { e.preventDefault(); m.className = 'form-msg show';
   if (!f.checkValidity()) { m.classList.add('err'); m.textContent = 'Please complete all required fields.'; return; }
-  m.textContent = 'Thank you. Your request has been sent to the GRPD Records Division. We will contact you when it is ready or if there are delays.'; f.reset(); }); })();
+  location.href = (window.GRIC_ROOT || '') + 'thank-you/'; }); })();
 </script>
 </body>
 </html>
