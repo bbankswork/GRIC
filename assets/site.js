@@ -100,9 +100,20 @@
     seal:  '1cH1aH9DGy31mJsl4M61_TgupHPL1tsZ4',
     angstead: '1anGmOGMXHnqziLeSB4qjEKGUDJ_IzrSl', // Chief Michael Angstead.jpg (client photo folder)
     memBriese: '11bFeIBuVgnsqvBxwDd9FVAPFtYB6ekN-', // Honoring Our Fallen-Officer Josh Briese.jpg
-    memReyes: '1KnovJV0Acy0G_n5stDP4wH3z-obdjlKz',  // Honoring Our Fallen-Armando Reyes.jpg
-    memLewis: '1lBmKbUpKBuhxEA1tN8BPwXzPWbs9F_RP',  // Honoring Our Fallen -Sgt. Kevin Lewis.png
-    fallenCover: '1Xdd9HFNRD9me3KACnATmnMWUrG4NaIuV', // FALLEN COVER Photo.jpg
+    memReyes: '1AODPqMCQ1AiLAdsTQYsQ_vRX6k5GCmJl', // New-Honoring-Our-Fallen-Armando-Reyes.jpg [folder 12]  // Honoring Our Fallen-Armando Reyes.jpg
+    memLewis: '19P3IYjBTIe36KkFryGzw7lm_ZnDHTZU5', // New-Honoring-Our-Fallen-Sgt.-Kevin-Lewis (WP crop) [folder 12]  // Honoring Our Fallen -Sgt. Kevin Lewis.png
+    fallenCover: '15BmY1Q9uB85kpCpNwp56ErPfdoTZZ1-i', // NEW-FALLEN-COVER-Photo.jpg [folder 12] // FALLEN COVER Photo.jpg
+    gdg2523: '1qQ0S1qJ74zN93Cuulf2D8ADLRUPh3MLR', // GDG_2523.jpg (Patrol) [Drive folder 12]
+    s2a8170: '14Px0J6Ctt3ZPr1PKwz7V7P9WTMf8Ney0', // S2A8170.jpg (K-9) [Drive folder 12]
+    rangersHero: '1zBy7aA26okqG3oaXOJQljjRree2yzc5I', // Rangers.jpg (WP hero is Rangers-hero-1920.mp4 video) [Drive folder 12]
+    rangersIntro: '1ac9iCN3OjPBx_BGBqLM_P9cXZ5OfHZ6H', // Rangers-copy.jpg [Drive folder 12]
+    bigs: '1iZdxk6nPm85HtNJMixPcvA3s0IEMjMoh', // NEW-Bigs-in-Blue.jpg [Drive folder 12]
+    bigsCopy: '1HRsQPpPrfGBdjgeWuAnsY7tT3aT66zL6', // NEW-Bigs-in-Blue-copy.jpg [Drive folder 12]
+    bigsCopy2: '18r18Jnmkdth8TeezdBaJMz59aGPg0hS6', // NEW-Bigs-in-Blue-copy-2.jpg [Drive folder 12]
+    img2206: '17t0WRXcg1xGEt0-FQwKfy-KDEsOu0pHM', // IMG_2206.jpg (Commendations hero) [Drive folder 12]
+    s2a0584: '1z0Khr7tiPVwGzzTaqp91CxK_vBWtixIN', // S2A0584.jpg (Your Voice Matters) [Drive folder 12]
+    vacationChecks: '19ok_HRC2MKdPNC012IbSg7ThzGnjrISE', // GRIC-Vacation-Home-Checks.png [Drive folder 12]
+    a2175: '1L0yfC0p3NCxc5T3lNKA8fLmPEAMeFrE3', // 4S4A2175.jpg (Mission vision, Missing Persons) [Drive folder 12]
     cadetCard: '1oxUVlZrOW7fXXjK-uv_aXgR44q2ZOzYK', // 0S2A0917.JPG (WP community engagement cadet card)
   };
   const IG = ['1RjDH3y27eB2jCUiKj6HKh69Ki1Db3b3n','1ZoNbvG3XEvIlADjj_sVEfQjOV_b54Y09','1_Z3C-uy7RVjyJ5Vwt7xD7iLIfXNMBhy_',
@@ -142,6 +153,7 @@
     chief: D(P.chief, 1400),
     angstead: D(P.angstead, 1400),
     memBriese: D(P.memBriese, 900), memReyes: D(P.memReyes, 900), memLewis: D(P.memLewis, 900), fallenCover: D(P.fallenCover, 2400), cadetCard: D(P.cadetCard, 900),
+    gdg2523: D(P.gdg2523, 1400), s2a8170: D(P.s2a8170, 1400), rangersHero: D(P.rangersHero, 2400), rangersIntro: D(P.rangersIntro, 1400), bigs: D(P.bigs, 2400), bigsCopy: D(P.bigsCopy, 2400), bigsCopy2: D(P.bigsCopy2, 1400), img2206: D(P.img2206, 2400), s2a0584: D(P.s2a0584, 1400), vacationChecks: D(P.vacationChecks, 1400), a2175: D(P.a2175, 1400),
     unitK9: D(P.p8480, 900), unitSwat: D(P.p8598, 900), unitSiu: D(P.p9891, 900), unitDispatch: D(P.p4634, 900),
     news1: D(IG[5], 800), news2: D(P.p8598, 800), news3: D(P.p4634, 800),
     /* join the team */
@@ -153,7 +165,7 @@
     /* about us */
     aboutHero: D(P.p8598, 2400), aboutWho: D(P.p9891, 1400), aboutRoots: D(P.p8831, 1400),
     /* mission */
-    missionHero: D(P.p1380, 2400), missionVision: D(P.p4634, 1400),
+    missionHero: D(P.p1380, 2400), missionVision: D(P.a2175, 1400),
     /* leadership */
     leaderHero: D(P.p9891, 2400),
     /* generic keys for any page: img-p8831, img-p9891 … img-ig1 … */
