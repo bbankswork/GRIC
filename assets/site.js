@@ -40,7 +40,7 @@
     commReq:      'online-forms/police-community-request/',
     news:         'news/',
     newsPost:     'news/grpd-is-hiring/',                       // sample article
-    missing:      'news/missing-persons/',
+    missing:      'resources/missing-persons/',
     contact:      'contact/',
     engagement:   'community-engagement/',
     bigs:         'big-brothers-big-sisters-bigs-in-blue-program/',
@@ -52,9 +52,9 @@
     commendForm:  'online-forms/commend-an-officer/',
     silent:       'resources/silent-witness/',
     recruitProc:  'join-the-team/police-recruit-process/',
-    mpChildren:   'news/missing-persons/missing-children/',
-    mpAdults:     'news/missing-persons/missing-adults/',
-    mpCold:       'news/missing-persons/cold-cases/',
+    mpChildren:   'resources/missing-persons/missing-children/',
+    mpAdults:     'resources/missing-persons/missing-adults/',
+    mpCold:       'resources/missing-persons/cold-cases/',
   };
   const PAGES = Object.fromEntries(Object.entries(R).map(([k, v]) => [k, ROOT + v || './']));
   /* Alert graphics open the full image (same as the WP build) */
