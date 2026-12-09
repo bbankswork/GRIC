@@ -51,8 +51,8 @@
     complaint:    'online-forms/submit-a-complaint/',
     commendForm:  'online-forms/commend-an-officer/',
     silent:       'resources/silent-witness/',
-    recruitProc:  'join-the-team/police-recruit-process/',          // linked from Join the Team
-    mpChildren:   'news/missing-persons/missing-children/',         // linked from Missing Persons
+    recruitProc:  'join-the-team/police-recruit-process/',
+    mpChildren:   'news/missing-persons/missing-children/',
     mpAdults:     'news/missing-persons/missing-adults/',
     mpCold:       'news/missing-persons/cold-cases/',
   };
@@ -67,7 +67,8 @@
     { label: 'About', key: 'about', href: PAGES.about, items: [
       ['About Us', PAGES.about], ['Mission', PAGES.mission], ['Leadership', PAGES.leadership], ['Fallen Officers', PAGES.fallen],
       ['Gila River Indian Community', PAGES.community] ] },
-    { label: 'Join the Team', key: 'join', href: PAGES.join, items: [] },
+    { label: 'Join the Team', key: 'join', href: PAGES.join, items: [
+      ['Join the Team', PAGES.join], ['Police Recruit Process', PAGES.recruitProc] ] },
     { label: 'Services', key: 'services', href: PAGES.patrol, items: [
       ['Patrol', PAGES.patrol], ['Traffic', PAGES.traffic], ['Property & Evidence', PAGES.evidence], ['Police Records', PAGES.records],
       ['Professional Standards', PAGES.commend], ['K-9 Unit', PAGES.k9], ['School Resource Officer', PAGES.sro], ['Rangers', PAGES.rangers],
@@ -80,7 +81,8 @@
       ['Submit a Complaint', PAGES.complaint], ['Commend an Officer', PAGES.commendForm],
       ['Police Community Request', PAGES.commReq], ['Traffic Enforcement Request', PAGES.trafficReq] ] },
     { label: 'Resources', key: 'resources', href: PAGES.resources, items: [
-      ['Missing Persons', PAGES.missing], ['Silent Witness', PAGES.silent], ['Amber Alert', ALERT('17G7zwL3NawgHeUsq8VH7Bwcn7WKEkV-V')], ['Safe Alert', ALERT('1nYrYTmv94-NIDYaWVuq0d8_oPvWNShNL')],
+      ['Missing Persons', PAGES.missing], ['Missing Children', PAGES.mpChildren], ['Missing Adults', PAGES.mpAdults],
+      ['Missing Persons Cold Cases', PAGES.mpCold], ['Silent Witness', PAGES.silent], ['Amber Alert', ALERT('17G7zwL3NawgHeUsq8VH7Bwcn7WKEkV-V')], ['Safe Alert', ALERT('1nYrYTmv94-NIDYaWVuq0d8_oPvWNShNL')],
       ['Turquoise Alert', ALERT('1l70iW2Q_VIuhViLiuJWzPK6LpEytX_xp')], ['Blue Alert', ALERT('1Pi7RpgFrgAQAI86ZFjRsP7OHBQucwu8g')] ] },
     { label: 'News', key: 'news', href: PAGES.news, items: [
       ['GRIC Police News', PAGES.news] ] },
