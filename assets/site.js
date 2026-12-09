@@ -42,10 +42,16 @@
     newsPost:     'news/grpd-is-hiring/',                       // sample article
     missing:      'news/missing-persons/',
     contact:      'contact/',
+    engagement:   'community-engagement/',
+    bigs:         'big-brothers-big-sisters-bigs-in-blue-program/',
+    trafficReq:   'online-forms/traffic-enforcement-request/',
+    resources:    'resources/',
+    privacy:      'privacy-policy/',
+    terms:        'terms-of-use/',
   };
   const PAGES = Object.fromEntries(Object.entries(R).map(([k, v]) => [k, ROOT + v || './']));
-  PAGES.privacy = soon('Privacy Policy');
-  PAGES.terms = soon('Terms of Use');
+  /* Alert graphics open the full image (same as the WP build) */
+  const ALERT = id => `https://lh3.googleusercontent.com/d/${id}=w2000`;
   window.GRIC_PAGES = PAGES;
   const isSoon = href => href.includes('coming-soon/');
 
@@ -54,18 +60,22 @@
     { label: 'About', key: 'about', href: PAGES.about, items: [
       ['About Us', PAGES.about], ['Mission', PAGES.mission], ['Leadership', PAGES.leadership], ['Fallen Officers', PAGES.fallen],
       ['Gila River Indian Community', PAGES.community] ] },
-    { label: 'Join the Team', key: 'join', href: PAGES.join, items: [
-      ['Application Requirements', PAGES.join], ['Cadet Program', PAGES.cadet] ] },
+    { label: 'Join the Team', key: 'join', href: PAGES.join, items: [] },
     { label: 'Services', key: 'services', href: PAGES.patrol, items: [
-      ['Patrol', PAGES.patrol], ['Traffic', PAGES.traffic], ['K-9 Unit', PAGES.k9], ['School Resource Officer', PAGES.sro], ['Rangers', PAGES.rangers] ] },
+      ['Patrol', PAGES.patrol], ['Traffic', PAGES.traffic], ['Property & Evidence', PAGES.evidence], ['Police Records', PAGES.records],
+      ['Professional Standards', PAGES.commend], ['K-9 Unit', PAGES.k9], ['School Resource Officer', PAGES.sro], ['Rangers', PAGES.rangers],
+      ['Community Engagement', PAGES.engagement] ] },
     { label: 'Crime Prevention', key: 'crime', href: PAGES.blockWatch, items: [
       ['Neighborhood Watch', PAGES.blockWatch], ['Vacation House Checks', PAGES.vacation], ['Sex Offender Info', PAGES.offenders],
       ['Blue Envelope Program', PAGES.blueEnvelope], ['Emergency Alert Sign-Up', PAGES.alerts] ] },
     { label: 'Online Forms', key: 'forms', href: PAGES.evidence, items: [
-      ['Property & Evidence', PAGES.evidence], ['Records Requests', PAGES.records], ['Commendations & Complaints', PAGES.commend],
-      ['Police Community Request', PAGES.commReq] ] },
+      ['Records Requests', PAGES.records], ['Commendations & Complaints', PAGES.commend],
+      ['Police Community Request', PAGES.commReq], ['Traffic Enforcement Request', PAGES.trafficReq] ] },
+    { label: 'Resources', key: 'resources', href: PAGES.resources, items: [
+      ['Missing Persons', PAGES.missing], ['Amber Alert', ALERT('17G7zwL3NawgHeUsq8VH7Bwcn7WKEkV-V')], ['Safe Alert', ALERT('1nYrYTmv94-NIDYaWVuq0d8_oPvWNShNL')],
+      ['Turquoise Alert', ALERT('1l70iW2Q_VIuhViLiuJWzPK6LpEytX_xp')], ['Blue Alert', ALERT('1Pi7RpgFrgAQAI86ZFjRsP7OHBQucwu8g')] ] },
     { label: 'News', key: 'news', href: PAGES.news, items: [
-      ['GRIC Police News', PAGES.news], ['Missing Persons', PAGES.missing] ] },
+      ['GRIC Police News', PAGES.news] ] },
     { label: 'Contact', key: 'contact', href: PAGES.contact, items: [] },
   ];
 
@@ -80,6 +90,12 @@
     p8480: '1BfXgyJb88D3JyhGrOAJhvWXDH3XnnL9g', // K-9 (matched to Figma SpecialtyUnits)
     chief: '1qkF0v_QxxhHYFa0u-9P6R2WmY-ZpRLQq', // media-box-image-police-department-meet-the-command-staff…
     seal:  '1cH1aH9DGy31mJsl4M61_TgupHPL1tsZ4',
+    angstead: '1anGmOGMXHnqziLeSB4qjEKGUDJ_IzrSl', // Chief Michael Angstead.jpg (client photo folder)
+    memBriese: '11bFeIBuVgnsqvBxwDd9FVAPFtYB6ekN-', // Honoring Our Fallen-Officer Josh Briese.jpg
+    memReyes: '1KnovJV0Acy0G_n5stDP4wH3z-obdjlKz',  // Honoring Our Fallen-Armando Reyes.jpg
+    memLewis: '1lBmKbUpKBuhxEA1tN8BPwXzPWbs9F_RP',  // Honoring Our Fallen -Sgt. Kevin Lewis.png
+    fallenCover: '1Xdd9HFNRD9me3KACnATmnMWUrG4NaIuV', // FALLEN COVER Photo.jpg
+    cadetCard: '1oxUVlZrOW7fXXjK-uv_aXgR44q2ZOzYK', // 0S2A0917.JPG (WP community engagement cadet card)
   };
   const IG = ['1RjDH3y27eB2jCUiKj6HKh69Ki1Db3b3n','1ZoNbvG3XEvIlADjj_sVEfQjOV_b54Y09','1_Z3C-uy7RVjyJ5Vwt7xD7iLIfXNMBhy_',
               '1XzlMdUZpqFbMDHEGcaf5BI7zTw2eVp65','14PTie7Am5tNmFPQbhU_2Bw8Z8MOXuJD9','1m31hX7aq6M3hhrijme0WDRt_tf6hLXxs'];
@@ -116,6 +132,8 @@
     hero: D(P.p8831, 2400), tile1: D(P.p9891, 1200), tile2: D(P.p4634, 1200), tile3: D(P.p1380, 1200), about: D(P.p8598, 1400),
     recruit: D(P.p9891, 2000),
     chief: D(P.chief, 1400),
+    angstead: D(P.angstead, 1400),
+    memBriese: D(P.memBriese, 900), memReyes: D(P.memReyes, 900), memLewis: D(P.memLewis, 900), fallenCover: D(P.fallenCover, 2400), cadetCard: D(P.cadetCard, 900),
     unitK9: D(P.p8480, 900), unitSwat: D(P.p8598, 900), unitSiu: D(P.p9891, 900), unitDispatch: D(P.p4634, 900),
     news1: D(IG[5], 800), news2: D(P.p8598, 800), news3: D(P.p4634, 800),
     /* join the team */

@@ -858,3 +858,11 @@ html{scroll-behavior:smooth}
 .ks-form .ack label b{color:var(--gold);padding-right:4px}
 .ks-form .release{max-height:240px;overflow-y:auto;padding:16px 20px;margin:4px 0 12px;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.1);font-size:13px;line-height:1.65;color:rgba(255,255,255,.7)}
 .ks-form .release p + p{margin-top:10px}
+.mem .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.ks-icons .ben-grid.two{grid-template-columns:repeat(2,1fr);max-width:880px;margin:0 auto}
+@media (max-width:700px){ .ks-icons .ben-grid.two{grid-template-columns:1fr} }
+.ks-contact.closer .btns{gap:12px;flex-wrap:wrap}
+.numbers.static{position:static}
+.ks-cards .pos-grid.two{grid-template-columns:repeat(2,1fr);max-width:880px;margin:0 auto}
+@media (max-width:700px){ .ks-cards .pos-grid.two{grid-template-columns:1fr} }
+.ks-split .prose h3{font-weight:900;font-size:18px;letter-spacing:.025em;text-transform:uppercase;padding-top:8px}

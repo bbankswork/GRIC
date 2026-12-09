@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Traffic Enforcement Request | Gila River Police Department</title>
+<meta name="description" content="Submit a non-emergency traffic enforcement request to the Gila River Police Department.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css?v=8dc673dd">
+</head>
+<body data-section="forms" data-root="../../">
+
+<div id="site-header"></div>
+
+<!-- A3a INTERIOR PAGE HERO -->
+<section class="page-hero">
+  <div class="bg"><img class="img-i62" alt="GRPD officers with Community children"></div>
+  <div class="inner"><h1>Traffic Enforcement Request</h1></div>
+</section>
+
+<!-- E1 FORM — CENTERED: TRAFFIC ENFORCEMENT REQUEST -->
+<!-- DEVELOPMENT: prototype form only — nothing is sent. Live build needs notification recipients and a confirmation email. -->
+<section class="ks-form" id="request">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Traffic Enforcement Request</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="form-card">
+      <div class="alert"><span>This form is for non-emergency traffic concerns and is not monitored for emergency response. For emergencies, call 911.</span></div>
+      <form id="trafficForm" novalidate>
+        <div class="row2"><div><label for="t-first">First Name *</label><input id="t-first" name="t-first" type="text" required></div><div><label for="t-last">Last Name *</label><input id="t-last" name="t-last" type="text" required></div></div>
+        <div class="row2"><div><label for="t-email">Email *</label><input id="t-email" name="t-email" type="email" required placeholder="jane@email.com"></div><div><label for="t-phone">Phone *</label><input id="t-phone" name="t-phone" type="tel" required placeholder="(520) 555-0100"></div></div>
+        <div class="row2"><div><label for="t-addr">Address *</label><input id="t-addr" name="t-addr" type="text" required></div><div><label for="t-zip">ZIP Code *</label><input id="t-zip" name="t-zip" type="text" inputmode="numeric" required></div></div>
+        <div class="field-full"><label for="t-time">Please provide a two-hour timeframe of when the issue is happening *</label><input id="t-time" name="t-time" type="text" required placeholder="Example: Monday-Friday, 1 PM-3PM"></div>
+        <div class="yn" style="margin-top:16px">Is this school related?<span><label><input type="radio" name="t-school" value="yes"> Yes</label><label><input type="radio" name="t-school" value="no"> No</label></span></div>
+        <div class="field-full"><label for="t-loc">Location of Concern *</label><input id="t-loc" name="t-loc" type="text" required></div>
+        <div class="field-full"><label for="t-desc">What is the concern? *</label><textarea id="t-desc" name="t-desc" required></textarea></div>
+        <button type="submit" class="btn submit">Submit My Form</button>
+        <p class="privacy">Your information is kept confidential and used only to respond to your inquiry.</p>
+        <div class="form-msg" id="trafficFormMsg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<div id="site-footer"></div>
+
+<script src="../../assets/site.js?v=8dc673dd"></script>
+<script>
+/* ---- Prototype form: validates only, nothing is sent ---- */
+(() => { const f = document.getElementById('trafficForm'), m = document.getElementById('trafficFormMsg');
+f.addEventListener('submit', e => { e.preventDefault(); m.className = 'form-msg show';
+  if (!f.checkValidity()) { m.classList.add('err'); m.textContent = 'Please complete all required fields.'; return; }
+  location.href = (window.GRIC_ROOT || '') + 'thank-you/'; }); })();
+</script>
+</body>
+</html>
