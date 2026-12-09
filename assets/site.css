@@ -961,3 +961,5 @@ html{scroll-behavior:smooth}
 @media (max-width:900px){ .ks-gallery .flyers{grid-template-columns:repeat(2,minmax(0,1fr))} }
 .ks-split .prose p + h3,.ks-split .prose ul + h3{padding-top:32px}
 .ks-split .prose h3 + p,.ks-split .prose h3 + ul{padding-top:12px}
+/* A3a hero: optional subtext under the title */
+.page-hero .sub{max-width:640px;padding-top:20px;font-size:16px;line-height:1.6;color:rgba(255,255,255,.75)}
