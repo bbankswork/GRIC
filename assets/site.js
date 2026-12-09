@@ -50,7 +50,7 @@
     terms:        'terms-of-use/',
     complaint:    'online-forms/submit-a-complaint/',
     commendForm:  'online-forms/commend-an-officer/',
-    silent:       'resources/silent-witness/',
+    silent:       'silent-witness/',
     recruitProc:  'join-the-team/police-recruit-process/',
     mpChildren:   'missing-persons/missing-children/',
     mpAdults:     'missing-persons/missing-adults/',
