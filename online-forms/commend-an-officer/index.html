@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Commend an Officer | Gila River Police Department</title>
+<meta name="description" content="Recognize a Gila River Police Department employee for excellent service.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css?v=14d145d2">
+</head>
+<body data-section="forms" data-root="../../">
+
+<div id="site-header"></div>
+
+<!-- A3a INTERIOR PAGE HERO -->
+<section class="page-hero">
+  <div class="bg"><img class="img-i33" alt="GRPD officers with Community families"></div>
+  <div class="inner"><h1>Commend an Officer</h1></div>
+</section>
+
+<!-- E1 FORM — CENTERED: COMMEND AN OFFICER (fields match the current GRIC Safety form) -->
+<!-- DEVELOPMENT: prototype form only, nothing is sent. -->
+<section class="ks-form" id="commend">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Commendations</p>
+      <h2>Commend an Officer</h2>
+      <div class="rule"></div>
+      <p>Recognize a GRPD employee for excellent service by completing the form below.</p>
+    </div>
+    <div class="form-card">
+      <form id="commendForm" novalidate>
+        <fieldset>
+          <legend>Your Interaction</legend>
+          <div class="row2"><div><label for="m-date">Date of Interaction *</label><input id="m-date" name="m-date" type="date" required></div><div><label for="m-loc">Location of Interaction *</label><input id="m-loc" name="m-loc" type="text" required></div></div>
+          <div class="field-full"><div><label for="m-officers">Name of Officer(s) *</label><input id="m-officers" name="m-officers" type="text" required></div></div>
+          <div class="field-full"><label for="m-desc">Please describe in detail your interaction with GRPD *</label><textarea id="m-desc" name="m-desc" required placeholder="Please include as much information as you can"></textarea></div>
+        </fieldset>
+        <fieldset>
+          <legend>Your Information</legend>
+          <div class="field-full"><div><label for="m-name">Your Name *</label><input id="m-name" name="m-name" type="text" required></div></div>
+          <div class="row2" style="margin-top:16px"><div><label for="m-email">Your Email *</label><input id="m-email" name="m-email" type="email" required></div><div><label for="m-phone">Your Phone Number</label><input id="m-phone" name="m-phone" type="tel"></div></div>
+          <div class="row2"><div><label for="m-addr1">Address 1</label><input id="m-addr1" name="m-addr1" type="text"></div><div><label for="m-addr2">Address 2</label><input id="m-addr2" name="m-addr2" type="text"></div></div>
+          <div class="row3"><div><label for="m-city">City</label><input id="m-city" name="m-city" type="text"></div><div><label for="m-state">State</label><select id="m-state" name="m-state"><option>Alabama</option><option>Alaska</option><option selected>Arizona</option><option>Arkansas</option><option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option><option>District of Columbia</option><option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option><option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option><option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option><option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option><option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option><option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option><option>Wisconsin</option><option>Wyoming</option></select></div><div><label for="m-zip">Zip Code</label><input id="m-zip" name="m-zip" type="text"></div></div>
+        </fieldset>
+        <button type="submit" class="btn submit">Submit</button>
+        <div class="form-msg" id="commendFormMsg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<div id="site-footer"></div>
+
+<script src="../../assets/site.js?v=14d145d2"></script>
+<script>
+/* ---- Prototype form: validates only, nothing is sent ---- */
+(() => { const f = document.getElementById('commendForm'), m = document.getElementById('commendFormMsg');
+f.addEventListener('submit', e => { e.preventDefault(); m.className = 'form-msg show';
+  if (!f.checkValidity()) { m.classList.add('err'); m.textContent = 'Please complete all required fields.'; return; }
+  location.href = (window.GRIC_ROOT || '') + 'thank-you/'; }); })();
+</script>
+</body>
+</html>

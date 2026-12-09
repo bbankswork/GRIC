@@ -48,6 +48,13 @@
     resources:    'resources/',
     privacy:      'privacy-policy/',
     terms:        'terms-of-use/',
+    complaint:    'online-forms/submit-a-complaint/',
+    commendForm:  'online-forms/commend-an-officer/',
+    silent:       'resources/silent-witness/',
+    recruitProc:  'join-the-team/police-recruit-process/',          // linked from Join the Team
+    mpChildren:   'news/missing-persons/missing-children/',         // linked from Missing Persons
+    mpAdults:     'news/missing-persons/missing-adults/',
+    mpCold:       'news/missing-persons/cold-cases/',
   };
   const PAGES = Object.fromEntries(Object.entries(R).map(([k, v]) => [k, ROOT + v || './']));
   /* Alert graphics open the full image (same as the WP build) */
@@ -70,9 +77,10 @@
       ['Blue Envelope Program', PAGES.blueEnvelope], ['Emergency Alert Sign-Up', PAGES.alerts] ] },
     { label: 'Online Forms', key: 'forms', href: PAGES.evidence, items: [
       ['Records Requests', PAGES.records], ['Commendations & Complaints', PAGES.commend],
+      ['Submit a Complaint', PAGES.complaint, true], ['Commend an Officer', PAGES.commendForm, true],
       ['Police Community Request', PAGES.commReq], ['Traffic Enforcement Request', PAGES.trafficReq] ] },
     { label: 'Resources', key: 'resources', href: PAGES.resources, items: [
-      ['Missing Persons', PAGES.missing], ['Amber Alert', ALERT('17G7zwL3NawgHeUsq8VH7Bwcn7WKEkV-V')], ['Safe Alert', ALERT('1nYrYTmv94-NIDYaWVuq0d8_oPvWNShNL')],
+      ['Missing Persons', PAGES.missing], ['Silent Witness', PAGES.silent], ['Amber Alert', ALERT('17G7zwL3NawgHeUsq8VH7Bwcn7WKEkV-V')], ['Safe Alert', ALERT('1nYrYTmv94-NIDYaWVuq0d8_oPvWNShNL')],
       ['Turquoise Alert', ALERT('1l70iW2Q_VIuhViLiuJWzPK6LpEytX_xp')], ['Blue Alert', ALERT('1Pi7RpgFrgAQAI86ZFjRsP7OHBQucwu8g')] ] },
     { label: 'News', key: 'news', href: PAGES.news, items: [
       ['GRIC Police News', PAGES.news] ] },

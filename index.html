@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=8dc673dd">
+<link rel="stylesheet" href="assets/site.css?v=14d145d2">
 <style>
 /* ============================================================
    GRICPD Homepage Mockup — built from Figma node 12023:10088
@@ -419,11 +419,34 @@ button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
   </div>
 </section>
 
+<!-- C8 TESTIMONIALS (Figma kitchen sink: C8 Testimonials) -->
+<!-- DEVELOPMENT: Sample comments for layout only. Replace with real Community feedback approved by GRPD. CMS fields per card: month/year, call type (title), comment. Carousel shows 4 on desktop, 2 on tablet, 1 on mobile. -->
+<section class="ks-testi">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our Testimonials</p>
+      <h2>What They Are Saying About Us</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="track" tabindex="0" aria-label="Community testimonials">
+      <article class="tcard"><time>October 2026</time><h3>Welfare Check</h3><p>The dispatcher and officer were extremely professional and competent. I appreciate their approach to solving my issue.</p><span class="qm" aria-hidden="true">&rdquo;</span></article>
+      <article class="tcard"><time>October 2026</time><h3>Criminal Damage</h3><p>The officer who came was very helpful and I appreciated her care.</p><span class="qm" aria-hidden="true">&rdquo;</span></article>
+      <article class="tcard"><time>October 2026</time><h3>Civil Standby</h3><p>Thank you, GRPD. You are a pleasure to deal with.</p><span class="qm" aria-hidden="true">&rdquo;</span></article>
+      <article class="tcard"><time>October 2026</time><h3>Traffic Collision</h3><p>The officer was polite and professional and walked me through every step.</p><span class="qm" aria-hidden="true">&rdquo;</span></article>
+      <article class="tcard"><time>September 2026</time><h3>Found Property</h3><p>An officer returned my lost wallet the same day. I am grateful for the extra effort.</p><span class="qm" aria-hidden="true">&rdquo;</span></article>
+      <article class="tcard"><time>September 2026</time><h3>Vacation House Check</h3><p>Officers checked on my home while I was away and left a note letting me know. It gave me real peace of mind.</p><span class="qm" aria-hidden="true">&rdquo;</span></article>
+      <article class="tcard"><time>September 2026</time><h3>Community Event</h3><p>The officers who visited our school event were kind and patient with every child who had a question.</p><span class="qm" aria-hidden="true">&rdquo;</span></article>
+      <article class="tcard"><time>August 2026</time><h3>Records Request</h3><p>The records staff answered all of my questions and made the process easy to understand.</p><span class="qm" aria-hidden="true">&rdquo;</span></article>
+    </div>
+    <div class="ctrl"><button class="prev" aria-label="Previous testimonials">←</button><span class="dots"></span><button class="next" aria-label="Next testimonials">→</button></div>
+  </div>
+</section>
+
 <div id="site-footer"></div>
 
-<script src="assets/site.js?v=8dc673dd"></script>
+<script src="assets/site.js?v=14d145d2"></script>
 <script>
-/* Images, nav, mobile menu and footer come from assets/site.js?v=8dc673dd */
+/* Images, nav, mobile menu and footer come from assets/site.js?v=14d145d2 */
 
 /* ---- Hero background video montage ---- */
 /* Header video: GRPD_General_16x9_4K.mp4 — autoplays muted and loops.
@@ -442,6 +465,19 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     requestAnimationFrame(tick);
   });
 }
+</script>
+<script>
+/* ---- C8 testimonials carousel ---- */
+document.querySelectorAll('.ks-testi').forEach(sec => {
+  const track = sec.querySelector('.track'), dots = sec.querySelector('.dots');
+  const pages = () => Math.max(1, Math.ceil(track.scrollWidth / track.clientWidth - 0.05));
+  const draw = () => { const n = pages(), cur = Math.round(track.scrollLeft / track.clientWidth);
+    dots.innerHTML = Array.from({length: n}, (_, i) => `<i class="${i === cur ? 'on' : ''}"></i>`).join(''); };
+  const go = d => track.scrollBy({left: d * track.clientWidth, behavior: 'smooth'});
+  sec.querySelector('.prev').addEventListener('click', () => go(-1));
+  sec.querySelector('.next').addEventListener('click', () => go(1));
+  track.addEventListener('scroll', () => requestAnimationFrame(draw)); addEventListener('resize', draw); draw();
+});
 </script>
 </body>
 </html>
