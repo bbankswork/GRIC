@@ -77,7 +77,7 @@
       ['Blue Envelope Program', PAGES.blueEnvelope], ['Emergency Alert Sign-Up', PAGES.alerts] ] },
     { label: 'Online Forms', key: 'forms', href: PAGES.evidence, items: [
       ['Records Requests', PAGES.records], ['Commendations & Complaints', PAGES.commend],
-      ['Submit a Complaint', PAGES.complaint, true], ['Commend an Officer', PAGES.commendForm, true],
+      ['Submit a Complaint', PAGES.complaint], ['Commend an Officer', PAGES.commendForm],
       ['Police Community Request', PAGES.commReq], ['Traffic Enforcement Request', PAGES.trafficReq] ] },
     { label: 'Resources', key: 'resources', href: PAGES.resources, items: [
       ['Missing Persons', PAGES.missing], ['Silent Witness', PAGES.silent], ['Amber Alert', ALERT('17G7zwL3NawgHeUsq8VH7Bwcn7WKEkV-V')], ['Safe Alert', ALERT('1nYrYTmv94-NIDYaWVuq0d8_oPvWNShNL')],
