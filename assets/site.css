@@ -934,3 +934,11 @@ html{scroll-behavior:smooth}
 .ks-form form > fieldset:first-child{margin-top:0}
 .sec-head.closer-foot{padding:40px 0 0!important;display:flex;flex-direction:column;align-items:center;gap:20px}
 .ks-contact.closer .sec-head > p + p{padding-top:12px}
+/* Contact cards: equal-width columns; 4-up closer uses the full width so numbers don't break */
+.ks-contact .grid{grid-template-columns:repeat(var(--n,4),minmax(0,1fr))}
+.ks-contact.closer .grid.four{max-width:none}
+.ks-contact .grid.four b{white-space:nowrap;font-size:22px}
+.ks-contact .grid.four .card.em b{font-size:30px}
+.ks-contact .grid.four .card.web b{font-size:19px}
+@media (max-width:1100px){ .ks-contact .grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .ks-contact .grid{grid-template-columns:1fr} }
