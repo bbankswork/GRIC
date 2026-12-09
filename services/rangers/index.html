@@ -18,8 +18,9 @@
 
 <!-- A3a INTERIOR PAGE HERO -->
 <section class="page-hero">
-  <!-- DEVELOPMENT: WP uses the Rangers-hero-1920.mp4 background video here (Drive folder 12); still image shown in the prototype. -->
-  <div class="bg"><img class="img-rangersHero" alt="Rangers working in the desert"></div>
+  <!-- HERO VIDEO: Rangers hero (same as WP Rangers-hero-1920.mp4). Web copy at videos/rangers-hero.mp4, 1920px, muted autoplay loop. Rangers.jpg shows until it plays. -->
+  <div class="bg" id="rangersBg"><img class="img-rangersHero" alt="Rangers working in the desert"><video autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
+  <button class="vid-toggle" aria-label="Pause background video">❚❚</button>
   <div class="inner"><h1>Rangers</h1></div>
 </section>
 
@@ -86,5 +87,9 @@
 <div id="site-footer"></div>
 
 <script src="../../assets/site.js?v=8630ce41"></script>
+<script>
+/* ---- Rangers hero background video ---- */
+GRIC_heroVideo('rangersBg', ['../../videos/rangers-hero.mp4'], 'rangersHero', { fallback: true });
+</script>
 </body>
 </html>
