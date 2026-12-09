@@ -82,8 +82,8 @@
       ['Police Community Request', PAGES.commReq], ['Traffic Enforcement Request', PAGES.trafficReq] ] },
     { label: 'Resources', key: 'resources', href: PAGES.resources, items: [
       ['Missing Persons', PAGES.missing], ['Missing Children', PAGES.mpChildren], ['Missing Adults', PAGES.mpAdults],
-      ['Missing Persons Cold Cases', PAGES.mpCold], ['Silent Witness', PAGES.silent], ['Amber Alert', ALERT('17G7zwL3NawgHeUsq8VH7Bwcn7WKEkV-V')], ['Safe Alert', ALERT('1nYrYTmv94-NIDYaWVuq0d8_oPvWNShNL')],
-      ['Turquoise Alert', ALERT('1l70iW2Q_VIuhViLiuJWzPK6LpEytX_xp')], ['Blue Alert', ALERT('1Pi7RpgFrgAQAI86ZFjRsP7OHBQucwu8g')] ] },
+      ['Missing Persons Cold Cases', PAGES.mpCold], ['Silent Witness', PAGES.silent], ['Amber Alert', ALERT('17G7zwL3NawgHeUsq8VH7Bwcn7WKEkV-V'), true], ['Safe Alert', ALERT('1nYrYTmv94-NIDYaWVuq0d8_oPvWNShNL'), true],
+      ['Turquoise Alert', ALERT('1l70iW2Q_VIuhViLiuJWzPK6LpEytX_xp'), true], ['Blue Alert', ALERT('1Pi7RpgFrgAQAI86ZFjRsP7OHBQucwu8g'), true] ] },
     { label: 'News', key: 'news', href: PAGES.news, items: [
       ['GRIC Police News', PAGES.news] ] },
     { label: 'Contact', key: 'contact', href: PAGES.contact, items: [] },
