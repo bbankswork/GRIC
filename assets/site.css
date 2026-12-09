@@ -929,3 +929,6 @@ html{scroll-behavior:smooth}
   .step h3{padding-top:6px}
   .step p{max-width:none}
 }
+/* Form card with no heading above the form: no extra top gap */
+.form-card > form:first-child{padding-top:0}
+.ks-form form > fieldset:first-child{margin-top:0}
