@@ -950,3 +950,14 @@ html{scroll-behavior:smooth}
 .ks-split .prose li{display:flex;gap:14px;font-size:15.2px;line-height:1.625;color:rgba(255,255,255,.85)}
 .ks-split .prose li::before{content:"";flex:none;width:6px;height:6px;margin-top:9px;background:var(--red)}
 .ks-split .prose .btns{padding-top:28px}
+
+/* C9 IMAGE GALLERY (flyers / posters): portrait thumbnails, click to view full size */
+.ks-gallery{background:var(--char);padding:96px 0}
+.ks-gallery.slate{background:var(--slate)}
+.ks-gallery .flyers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.ks-gallery .flyer{position:relative;display:block;aspect-ratio:8.5/11;background:var(--char);border:1.2px solid rgba(255,255,255,.08);overflow:hidden;transition:border-color .3s,transform .3s}
+.ks-gallery .flyer:hover{border-color:rgba(153,0,0,.7);transform:translateY(-4px)}
+.ks-gallery .flyer img{width:100%;height:100%;object-fit:cover}
+.ks-gallery .flyer.ph{display:flex;align-items:center;justify-content:center}
+.ks-gallery .flyer.ph span{font-weight:700;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.3)}
+@media (max-width:900px){ .ks-gallery .flyers{grid-template-columns:repeat(2,minmax(0,1fr))} }
